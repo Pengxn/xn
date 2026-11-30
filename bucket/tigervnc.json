@@ -10,6 +10,7 @@
         }
     },
     "innosetup": true,
+    "bin": "vncviewer.exe",
     "shortcuts": [
         [
             "vncviewer.exe",
