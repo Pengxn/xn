@@ -1,12 +1,12 @@
 {
-    "version": "7.4.7",
+    "version": "7.5.0",
     "homepage": "https://telegram.org",
     "description": "A messaging app with a focus on speed and security.",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.4.7/td-portable-win-x64-7.4.7.zip",
-            "hash": "4e3b268ed94305106cdb41c021674c1ea978ae5e69546047d0fd01ade79c2230"
+            "url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.0/td-portable-win-x64-7.5.0.zip",
+            "hash": "073c700e37d70873b130f13ff1ead6066c88be0f4d8924044583c6d3965a283f"
         }
     },
     "extract_dir": "Telegram",
