@@ -1,12 +1,12 @@
 {
-    "version": "1.106.4",
+    "version": "1.106.5",
     "description": "Tailscale a WireGuard based mesh VPN, used to connect your computers and other devices together securely.",
     "homepage": "https://tailscale.com",
     "license": "BSD-3-Clause",
     "architecture": {
         "64bit": {
-            "url": "https://pkgs.tailscale.com/stable/tailscale-setup-1.106.4-amd64.msi",
-            "hash": "9686848637e3f499532ef714bfe30709b15515f2b9a7173da95cc0ca549ac3ad",
+            "url": "https://pkgs.tailscale.com/stable/tailscale-setup-1.106.5-amd64.msi",
+            "hash": "d1ac89d55bbc069f17edc3b8f6cb5f22c279b91b39bec9b6c3bda0de9e9aeb9d",
             "extract_dir": "PFiles64\\Tailscale"
         }
     },
