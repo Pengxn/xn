@@ -1,13 +1,13 @@
 {
-    "version": "1.10.1",
+    "version": "1.11.0",
     "homepage": "https://getfoundry.sh",
     "description": "Foundry is a toolkit for Ethereum application development.",
     "license": "MIT|Apache-2.0",
     "env_add_path": ".",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/foundry-rs/foundry/releases/download/v1.10.1/foundry_v1.10.1_win32_amd64.zip",
-            "hash": "997c006ff3ba51f685886c1cb4d4a81eae3643b531ede0a1b84b312507f46d8e"
+            "url": "https://github.com/foundry-rs/foundry/releases/download/v1.11.0/foundry_v1.11.0_win32_amd64.zip",
+            "hash": "2683db904d12f9aa47bea4739fcd212a7b172f55bdbb46105d1ea6a8b2d40ee2"
         }
     },
     "checkver": {
